@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  index.html - Voorpagina van de Promotie-website
+  ============================================================
+  Dit is de hoofdpagina (homepage) van de informatiewebsite.
+  Alle styling staat in een apart bestand: ./css/style.css
+  Zo blijven HTML (structuur) en CSS (presentatie) gescheiden.
+  ============================================================
+-->
+<html lang="nl">
+
+<head>
+    <!-- Basisinformatie over de pagina -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Welkom op de informatiepagina van de Promotie-website. Ontdek informatie over de aankomende game Kirby and the World Beyond, onze diensten, nieuws en contactinformatie.">
+
+    <!-- Titel die in de browser-tabblad wordt weergegeven -->
+    <title>Home | Promotie-website</title>
+
+    <!-- Koppeling naar het externe CSS-bestand (geen inline styles!) -->
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../script/index.js"></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+    
+            <!-- Logo / sitenaam -->
+            <img src="../images/logo.png" alt="logo kirby and the world beyond" class="img-header">
+    
+            <!-- Navigatiemenu -->
+            <nav class="main-nav" aria-label="Hoofdnavigatie">
+                <ul>
+                    <li><a href="../../voorpagina.html">Home</a></li>
+                    <li><a href="#placeholder" class="active">informatie</a></li>
+                    <li><a href="#placeholder">media</a></li>
+                    <li><a href="#placeholder">veel gestelde vragen</a></li>
+                </ul>
+            </nav>
+             
+    
+        </div>
+
+        <section id="kirby" class="section section-alt">
+            <div class="container">
+                <div class="game-grid">
+                
+                    <!-- Algemene informatie over de game -->
+                    <div class="game-info">
+                        <h3>Over de game</h3>
+                        <p>
+                            <strong>Kirby and the World Beyond</strong> is een aankomende
+                            3D-platformgame van HAL Laboratory, uitgegeven door Nintendo. De game
+                            werd op <strong>9 september 2026</strong> aangekondigd tijdens een
+                            Nintendo Direct en komt in het <strong>voorjaar van 2027</strong>
+                            exclusief uit voor de Nintendo Switch 2.
+                        </p>
+                        <p>
+                            Kirby kan een uitgestrekte 3D-wereld vrij verkennen met zijn
+                            <strong>Copy Abilities</strong>. De krachten worden niet alleen voor
+                            gevechten gebruikt, maar ook om verder te komen: met bommen omhoog
+                            schieten, het zwaard in bomen steken om te klimmen of met de Cutter
+                            razendsnel afstanden afleggen.
+                        </p>
+                        <p>
+                            In het verhaal redt Kirby een mysterieus meisje met bijzondere
+                            krachten uit de handen van King Dedede. Nadat Kirby Dedede de lucht in
+                            slingert, ontstaat er een gat en stuit hij op een enorme muur. Wat
+                            schuilt erachter? Die vraag staat centraal in het avontuur.
+                        </p>
+                        <p>
+                            Het is de veertiende hoofdgame uit de Kirby-reeks en de tweede
+                            volledig 3D-Kirbygame, na <em>Kirby and the Forgotten Land</em>. De
+                            release valt samen met het 35-jarig bestaan van de serie.
+                        </p>
+                    </div>
+                
+                    <!-- Feiten over de game in een overzichtelijke lijst -->
+                    <div class="game-facts">
+                        <h3>Gegevens</h3>
+                        <ul class="fact-list">
+                            <li><strong>Ontwikkelaar:</strong> HAL Laboratory</li>
+                            <li><strong>Uitgever:</strong> Nintendo</li>
+                            <li><strong>Release:</strong> Voorjaar 2027</li>
+                            <li><strong>Platform:</strong> Nintendo Switch 2</li>
+                            <li><strong>Genre:</strong> Actie / avontuur (3D)</li>
+                            <li><strong>Spelers:</strong> Nog niet bekendgemaakt</li>
+                            <li><strong>Aangekondigd:</strong> 9 september 2026</li>
+                            <li><strong>Japanse titel:</strong> 星のカービィ ワールドビヨンド</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card-grid game-features">
+                
+                    <article class="info-card">
+                        <div class="card-icon">&#127757;</div>
+                        <h3>Vrij verkennen</h3>
+                        <p>Reis door een uitgestrekte 3D-wereld, van groene weilanden tot hoge rotsen.</p>
+                    </article>
+                
+                    <article class="info-card">
+                        <div class="card-icon">&#9876;</div>
+                        <h3>Copy Abilities</h3>
+                        <p>Gebruik krachten zoals Zwaard en Cutter om te klimmen, te snijden en te reizen.</p>
+                    </article>
+                
+                    <article class="info-card">
+                        <div class="card-icon">&#129504;</div>
+                        <h3>De mysterieuze muur</h3>
+                        <p>Achter de reusachtige muur wacht een onbekende wereld vol raadsels.</p>
+                    </article>
+                
+                </div>
+                
+                <!-- Let op: de game is nog niet verschenen -->
+                <div class="game-note">
+                    <h3>&#128197; Game is in pre orderen</h3>
+                    <p>
+                        &#127918;De game is the pre orderen voor de nitendo switch 2 voor &#128182; 69,99 euro. <br>
+                        En te spelen op 4-maart-2027.
+                    </p>
+                </div>
+                <br>
+                <article class="info-card">
+                    <div class="card-icon">
+                        <p>&#9202;</p><p id="countdown"></p>
+                    </div>
+                </article>
+                
+                </div>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <p>&copy; 2026 Promotie-website. Alle rechten voorbehouden.</p>
+                <nav class="footer-nav" aria-label="Footer navigatie">
+                    <li><a href="#placeholder" class="active">Home</a></li>
+                    <li><a href="#placeholder">informatie</a></li>
+                    <li><a href="#placeholder">media</a></li>
+                    <li><a href="#placeholder">veel gestelde vragen</a></li>
+                </nav>
+            </div>
+        </footer>
+    </header>
