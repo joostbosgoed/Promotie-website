@@ -22,6 +22,7 @@
   --border-radius: 12px;         /* Standaard afgeronde hoeken */
   --container-width: 1140px;     /* Maximale breedte van content */
   --transition: 0.2s ease;       /* Standaard animatietijd */
+  --hero-gradient: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%); /* Hero achtergrondkleur*/ 
 }
 
 /* ------------------------------------------------------------
@@ -153,7 +154,7 @@ ul {
    5. HERO SECTIE
    ------------------------------------------------------------ */
 .hero {
-  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+  background: var(--hero-gradient);
   padding: 80px 0;
 }
 
